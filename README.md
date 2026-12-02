@@ -4,6 +4,17 @@
 
 [Launch the demo](https://stephaniehapp.github.io/talent-bot/) · [Full portfolio](https://stephaniehapp.github.io/) · Part of my [AI Talent Lab](https://github.com/stephaniehapp)
 
+![Screenshot of the demo](screenshot.png)
+
+## At a glance
+
+| | |
+|---|---|
+| **My role** | Designed and built the Slack app and every automation it runs |
+| **Who uses it** | Approvers, interviewers, hiring managers, the talent team and the People team |
+| **Impact** | Seven automations that used to be sent by hand from my own Slack |
+| **Status** | Live |
+
 ## The problem
 
 Reminders, scorecard chases, approval nudges and check-ins were manual, sent from my own Slack, and easy to miss when the team was stretched.
